@@ -481,6 +481,16 @@ export const PRESETS_MONTIX: Record<'montix.feif.space', Preset> = {
         ],
       }),
 
+      // Ergänzt am 14.12.2026 mit dem Support-Zugang (Kilpro, server/abgleich/speicher.mjs support*).
+      ds.freitext({
+        titel: 'Support-Zugang',
+        absaetze: [
+          'Gleicht Ihr Betrieb über unseren Server ab, kann ein Verwalter uns erlauben, für ihn etwas im Betrieb zu ändern, etwa ein Profil oder die Firmendaten. Ohne diese Freigabe sehen wir nicht in Ihren Betrieb hinein. Die Freigabe gilt 24 Stunden; der Verwalter kann sie jederzeit vorher beenden.',
+          'Dafür speichern wir, bis wann die Freigabe gilt, wer sie erteilt hat und, wenn eingetragen, was geändert werden soll. Wir bekommen darüber eine Mail. Während der Freigabe melden wir uns mit einem eigenen Konto „Montix Support“ an. Es steht als Verwalter in der Mitarbeiterliste, und was wir ändern, ist wie jede andere Änderung mit diesem Konto verbunden. Ist die Freigabe zu Ende, sperrt der Server das Konto und meldet unsere Geräte ab; die Angaben zur Freigabe löscht er dabei.',
+          'Wir handeln dabei im Auftrag Ihres Betriebs; es gilt der Vertrag zur Auftragsverarbeitung. Für uns selbst ist Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO: Sie haben uns um die Änderung gebeten.',
+        ],
+      }),
+
       // Ergänzt am 14.12.2026 mit dem Empfehlungsprogramm (Kilpro 917b4aa,
       // server/abgleich/empfehlung.mjs, nur auf dem zentralen Server).
       ds.freitext({
