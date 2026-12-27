@@ -433,6 +433,15 @@ export const PRESETS_MONTIX: Record<'montix.feif.space', Preset> = {
       }),
 
       ds.freitext({
+        titel: 'Lkw-Parkplätze',
+        absaetze: [
+          'Die Suche nach Raststätten und Lkw-Parkplätzen läuft immer über unseren Server, auch wenn Ihr Betrieb einen eigenen hat. Tippen Sie auf „In meiner Nähe“, fragt die App einmal den Standort ab und schickt ihn dorthin, um die nächsten Plätze zu finden; suchen Sie nach einem Ort oder einer Autobahn, geht dieser Text hinaus. Öffnen Sie die Karte, überträgt sie den angezeigten Ausschnitt und, falls schon ermittelt, Ihren Standort. Gespeichert wird davon nichts. Das Verzeichnis der Plätze stammt aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) und liegt auf demselben Server; ein fremder Dienst ist nicht beteiligt.',
+          'Sie können melden, ob an einem Platz noch etwas frei oder alles belegt ist. Die Meldung besteht aus dem Platz, dem Stand und der Uhrzeit. Dazu kommt eine Zufallskennung, die Ihr Gerät jeden Tag neu bildet und von der wir nur eine Prüfsumme speichern; sie sorgt dafür, dass ein Gerät je Platz nur einmal zählt. Name, Betrieb, Konto und Standort sind nicht dabei. Andere Nutzer sehen den Stand, die Uhrzeit und die Zahl der Meldungen, zwei Stunden lang. Nach spätestens rund einem Tag wird die Meldung gelöscht.',
+          'Gegen Missbrauch zählt der Server im Arbeitsspeicher, wie viele Anfragen am Tag aus demselben Netz kommen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: das Interesse, freie Stellplätze zu finden und die Auskunft darüber verlässlich zu halten. Welche Plätze Sie sich merken, bleibt auf Ihrem Gerät.',
+        ],
+      }),
+
+      ds.freitext({
         titel: 'Sensoren',
         absaetze: [
           'Die Werkzeuge lesen die Sensoren des Geräts: Wasserwaage den Lagesensor, Kompass das Magnetfeld, der Höhenmesser den Luftdruck. Beim Kalibrieren der Wasserwaage prüft zusätzlich das Gyroskop, ob Sie das Gerät wirklich um 180 Grad gedreht haben.',
